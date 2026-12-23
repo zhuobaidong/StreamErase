@@ -5,12 +5,12 @@ Official PyTorch implementation of the paper:
 **StreamErase: Towards Ultra-Fast Streaming Video Erasing**
 <br>
 [Zhuobai Dong]()<sup>1</sup>, 
-[Xiaobing Tu](https://scholar.google.com/citations?hl=zh-CN&user=aSqi480AAAAJ)<sup>2</sup>,
-[Xiantao Zhang](https://cn.linkedin.com/in/xiantao-zhang-66bb4317/)<sup>2</sup>,
-[Jinkui Ren](https://www.linkedin.com/in/jack-ren-2069968/)<sup>2</sup>,
-[Yinggui Wang](https://dblp.org/pid/136/1775.html)<sup>2</sup>,
-[Yue Ma](https://mayuelala.github.io/)<sup>3</sup>,
-[Linfeng Zhang](http://www.zhanglinfeng.tech/)<sup>4</sup>,
+[Xiaobing Tu]()<sup>2</sup>,
+[Xiantao Zhang]()<sup>2</sup>,
+[Jinkui Ren]()<sup>2</sup>,
+[Yinggui Wang]()<sup>2</sup>,
+[Yue Ma]()<sup>3</sup>,
+[Linfeng Zhang]()<sup>4</sup>,
 <br>
 <sup>1</sup>WuHan University, <sup>2</sup>Alibaba Group, <sup>3</sup>The Hong Kong University of Science and Technology, 
 <br>
