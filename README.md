@@ -4,17 +4,13 @@ Official PyTorch implementation of the paper:
 
 **StreamErase: Towards Ultra-Fast Streaming Video Erasing**
 <br>
-[Zhuobai Dong]()<sup>1</sup>, 
-[Xiaobing Tu]()<sup>2</sup>,
-[Xiantao Zhang]()<sup>2</sup>,
-[Jinkui Ren]()<sup>2</sup>,
-[Yinggui Wang]()<sup>2</sup>,
-[Yue Ma]()<sup>3</sup>,
-[Linfeng Zhang]()<sup>4</sup>,
-<br>
-<sup>1</sup>WuHan University, <sup>2</sup>Alibaba Group, <sup>3</sup>The Hong Kong University of Science and Technology, 
-<br>
-<sup>4</sup>Shanghai Jiao Tong University
+[Zhuobai Dong](), 
+[Xiaobing Tu](),
+[Xiantao Zhang](),
+[Jinkui Ren](),
+[Yinggui Wang](),
+[Yue Ma](),
+[Linfeng Zhang](),
 <br>
 [ArXiv](https://arxiv.org/abs/2610.20137) | [Homepage](https://zhuobaidong.github.io/StreamErase/) | [Model🤗](https://huggingface.co/zhuobai/StreamErase)
 
