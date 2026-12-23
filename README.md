@@ -4,7 +4,7 @@ Official PyTorch implementation of the paper:
 
 **StreamErase: Towards Ultra-Fast Streaming Video Erasing**
 <br>
-[Zhuobai Dong](https://zhuobaidong.github.io/)<sup>1</sup>, 
+[Zhuobai Dong]()<sup>1</sup>, 
 [Xiaobing Tu](https://scholar.google.com/citations?hl=zh-CN&user=aSqi480AAAAJ)<sup>2</sup>,
 [Xiantao Zhang](https://cn.linkedin.com/in/xiantao-zhang-66bb4317/)<sup>2</sup>,
 [Jinkui Ren](https://www.linkedin.com/in/jack-ren-2069968/)<sup>2</sup>,
